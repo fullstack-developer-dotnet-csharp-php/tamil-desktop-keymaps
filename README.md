@@ -7,9 +7,9 @@ Unicode Tamil keyboard layout XML files for desktop typing tools.
 | File | Rules | Mode | Key Highlights |
 | :--- | :---: | :--- | :--- |
 | `Tamil_Unicode_Simple.xml` | 871 | Pulli-first (auto-doubling) | Alphabetical 26-key (`q`=க் … `p`=ம், `a`=ய் … `k`=ன்); `l` modifier for vowel length & Sanskrit/Grantha (`ql`=ஸ்ரீ, `wl`=க்ஷ், `el`=ஹ், `rl`=ஷ், `tl`=ஸ், `yl`=ஜ், `ul`=ஶ், `il`=ௐ, `ml`=ஃ) |
-| `Tamil_Unicode_SimpleDT.xml` | 524 | Dot Typing (no auto-doubling) | Bare consonants (`q`=க … `p`=ம); `l` adds pulli (`ql`=க்); `uyir + l` → `uyir + ஃ`; `Shift+Q..I` for Grantha & ௐ |
+| `Tamil_Unicode_SimpleDT.xml` | 524 | Dot Typing (no auto-doubling) | Bare consonants (`q`=க … `p`=ம); `l` adds pulli (`ql`=க்); `uyir + l` → `uyir + ஃ`; **`qll`..`ill`** for Grantha & ௐ; `Shift+A..Z` = English caps |
 | `Tamil_Unicode_Tamil26.xml` | 547 | Pulli-first | Standard Tamil 26 layout (`s`=க், `q`=ங், `a`=த் …); `g` modifier for vowel length & Grantha (`qg`=ஸ்ரீ … `ig`=ௐ, `mg`=ஃ) |
-| `Tamil_Unicode_Tamil26DT.xml` | 524 | Dot Typing (no auto-doubling) | Bare consonants (`s`=க, `a`=த …); `g` adds pulli (`sg`=க்); `uyir + g` → `uyir + ஃ`; `Shift+Q..I` for Grantha & ௐ |
+| `Tamil_Unicode_Tamil26DT.xml` | 524 | Dot Typing (no auto-doubling) | Bare consonants (`s`=க, `a`=த …); `g` adds pulli (`sg`=க்); `uyir + g` → `uyir + ஃ`; **`qgg`..`igg`** for Grantha & ௐ; `Shift+A..Z` = English caps |
 
 ## Uyir + Dot Mapping (`SimpleDT` & `Tamil26DT`)
 
@@ -23,20 +23,22 @@ Unicode Tamil keyboard layout XML files for desktop typing tools.
 | ஒ | `ng` | `nl` | ஒஃ | `nn` / `nn` → ஓ |
 | ஔ | `mg` | `ml` | ஃ | Standalone aytham |
 
-## Sanskrit / Grantha on `Shift` (`SimpleDT` & `Tamil26DT`)
+## Sanskrit / Grantha via Double-Dot (`SimpleDT` & `Tamil26DT`)
 
-| Shortcut | Output |
-| :--- | :---: |
-| `Shift + Q` | ஸ்ரீ |
-| `Shift + W` | க்ஷ |
-| `Shift + E` | ஹ |
-| `Shift + R` | ஷ |
-| `Shift + T` | ஸ |
-| `Shift + Y` | ஜ |
-| `Shift + U` | ஶ |
-| `Shift + I` | ௐ |
+All 26 `Shift + A..Z` keys remain **pure English uppercase letters** (`A`–`Z`).
 
-To type capital English `Q, W, E, R, T, Y, U, I` in DT modes, press the key followed by backtick `` ` `` (e.g. `` Q` `` → `Q`). Lowercase English escapes work with `` a` ``–`` z` `` across all 4 layouts.
+| Tamil26DT (`+ gg`) | SimpleDT (`+ ll`) | Output | Example with dot/vowel |
+| :--- | :--- | :---: | :--- |
+| `qgg` | `qll` | ஸ்ரீ | — |
+| `wgg` | `wll` | க்ஷ | `wggg` / `wlll` = க்ஷ், `wggh` / `wllz` = க்ஷா |
+| `egg` | `ell` | ஹ | `eggg` / `elll` = ஹ், `eggh` / `ellz` = ஹா |
+| `rgg` | `rll` | ஷ | `rggg` / `rlll` = ஷ், `rggh` / `rllz` = ஷா |
+| `tgg` | `tll` | ஸ | `tggg` / `tlll` = ஸ், `tggh` / `tllz` = ஸா |
+| `ygg` | `yll` | ஜ | `yggg` / `ylll` = ஜ், `yggh` / `yllz` = ஜா |
+| `ugg` | `ull` | ஶ | `uggg` / `ulll` = ஶ், `uggh` / `ullz` = ஶா |
+| `igg` | `ill` | ௐ | — |
+
+Lowercase English escapes work with `` a` ``–`` z` `` across all 4 layouts.
 
 ## Download
 
